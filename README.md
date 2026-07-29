@@ -1,0 +1,2 @@
+# sparc
+test sparc
